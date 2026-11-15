@@ -1,6 +1,8 @@
 {
   "compilerOptions": {
+    "allowImportingTsExtensions": true,
     "jsx": "react-jsx",
+    "noEmit": true,
     "types": ["node", "react"],
     "paths": {
       "#/*": ["./src/*"],

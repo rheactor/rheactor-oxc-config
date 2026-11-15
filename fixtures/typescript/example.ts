@@ -294,7 +294,7 @@ export const strAny: string = anyValue;
 anyValue();
 
 // Rule: typescript/no-unsafe-declaration-merging
-// oxlint-disable-next-line typescript/no-empty-interface typescript/no-unsafe-declaration-merging typescript/no-empty-object-type no-redeclare
+// oxlint-disable-next-line typescript/no-empty-interface typescript/no-unsafe-declaration-merging typescript/no-empty-object-type
 interface NoUnsafeDeclarationMerging {}
 
 // oxlint-disable-next-line typescript/no-extraneous-class

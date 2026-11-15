@@ -1,6 +1,8 @@
 import type { DummyRuleMap, OxlintConfig } from "oxlint";
 import { defineConfig } from "oxlint";
 
+import { defaultIgnorePatterns } from "#/ignore-patterns.ts";
+
 type LintPlugins = NonNullable<OxlintConfig["plugins"]>;
 
 function isPackageInstalled(packageName: string) {
@@ -832,7 +834,7 @@ export const vitestRules: DummyRuleMap = {
 
 // oxlint-disable-next-line import/no-anonymous-default-export
 export default defineConfig({
-  ignorePatterns: ["dist"],
+  ignorePatterns: [...defaultIgnorePatterns],
   rules: allRules,
   overrides: [
     { files: ["**/*.ts"], rules: nodeRules },
