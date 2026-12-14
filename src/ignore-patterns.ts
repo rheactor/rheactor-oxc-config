@@ -24,6 +24,7 @@ export const defaultIgnorePatterns = [
   "**/.yarn/cache/",
   "**/.yarn/install-state.gz",
   "**/.yarn/unplugged/",
+  "*.d.ts",
   "coverage/",
   "dist/",
   "node_modules/",
